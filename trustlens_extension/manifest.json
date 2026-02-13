@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "TrustLens",
+  "version": "1.0",
+  "description": "Video Authenticity Checker",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+ "content_scripts": [
+  {
+    "matches": ["<all_urls>"],
+    "js": ["utils.js", "content.js"]
+  }
+]
+
+}

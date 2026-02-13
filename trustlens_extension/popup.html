@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+    <h2>TrustLens</h2>
+
+    <div class="card">
+
+        <div class="score-section">
+            <span id="scoreValue">--</span>
+            <span class="label">Trust Score</span>
+        </div>
+
+        <div id="trustBar">
+            <div id="trustFill"></div>
+        </div>
+
+        <div id="trustLevel">UNVERIFIED</div>
+
+        <div class="votes">
+            <div>🚨 <span id="misleadCount">0</span></div>
+            <div>✅ <span id="authCount">0</span></div>
+        </div>
+
+    </div>
+
+    <button id="checkBtn">Check Video Trust</button>
+
+    <div class="vote-buttons">
+        <button id="misleadBtn">Looks Misleading 🚨</button>
+        <button id="authBtn">Seems Authentic ✅</button>
+    </div>
+
+    <!-- ✅ ADD THIS 🔥🔥🔥 -->
+    <div id="status">Ready to analyze</div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
